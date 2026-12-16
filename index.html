@@ -8,7 +8,9 @@
 <meta property="og:title" content="USAGI Coffee">
 <meta property="og:description" content="Small details make a better cup.">
 <meta property="og:image" content="asset/frame1/variant1/Robusta.png">
+<link rel="preload" as="image" href="asset/frame1/variant2/MOCKUP%20BAG%20NEW%20copy%201.png">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <header class="nav" id="nav">
@@ -24,62 +26,54 @@
 </header>
 
 <main>
-  <section class="hero" id="product" tabindex="-1" aria-label="Sản phẩm USAGI">
-    <div class="slides" id="slides" aria-live="polite">
-      <figure class="slide slide-arabica active" data-title="USAGI Arabica" data-product="arabica">
-        <div class="product-scene">
-          <div class="product-wordmark" aria-hidden="true">
-            <img class="wordmark-ara" src="asset/frame1/variant2/ARA.png" alt="" width="223" height="79">
-            <img class="wordmark-bica" src="asset/frame1/variant2/BICA.png" alt="" width="249" height="82">
-          </div>
-          <img class="product-bag" src="asset/frame1/variant2/MOCKUP%20BAG%20NEW%20copy%201.png" alt="Túi cà phê Arabica USAGI 500 g." width="465" height="721">
+  <section class="hero" id="product" tabindex="-1" aria-roledescription="carousel" aria-label="Sản phẩm USAGI">
+    <h1 class="sr-only" id="heroTitle">USAGI Arabica</h1>
+    <!-- Khung 1920×1080 theo thiết kế; mọi lớp đặt theo % toạ độ gốc -->
+    <div class="stage">
+      <div class="slide" data-title="USAGI Arabica" data-product="arabica" role="group" aria-roledescription="slide" aria-label="1 / 3: Arabica">
+        <img class="product" src="asset/frame1/variant2/MOCKUP%20BAG%20NEW%20copy%201.png" alt="Túi cà phê Arabica USAGI 500 g." width="465" height="721" style="--x:39.583%;--y:16.667%;--w:24.219%">
+        <img class="word word-left" src="asset/frame1/variant2/ARA.png" alt="" width="223" height="79" style="--x:29.375%;--y:48.796%;--w:11.615%">
+        <img class="word word-right" src="asset/frame1/variant2/BICA.png" alt="" width="249" height="82" style="--x:60.99%;--y:48.704%;--w:12.969%">
+        <div class="beans" aria-hidden="true">
+          <span class="bean fore" style="--cx:90.63;--cy:83.38;--w:16.15;--z:1.6;--d:0ms;--fd:7.4s"><img src="asset/frame1/variant2/coffee%20ro-02%201.png" alt="" width="310" height="287"></span>
+          <span class="bean fore" style="--cx:15.6;--cy:74.54;--w:20.89;--z:1.8;--d:60ms;--fd:8.6s"><img src="asset/frame1/variant2/coffee%20ro-03%201.png" alt="" width="401" height="424"></span>
+          <span class="bean" style="--cx:27.73;--cy:29.31;--w:19.01;--z:1.1;--d:120ms;--fd:6.8s"><img src="asset/frame1/variant2/coffee%20ro-04%201.png" alt="" width="365" height="273"></span>
+          <span class="bean" style="--cx:28.98;--cy:12.31;--w:8.28;--z:.6;--d:200ms;--fd:7.9s"><img src="asset/frame1/variant2/coffee%20ro-06%201.png" alt="" width="159" height="152"></span>
+          <span class="bean" style="--cx:33.15;--cy:70.09;--w:8.28;--z:.6;--d:160ms;--fd:6.4s"><img src="asset/frame1/variant2/coffee%20ro-06%202.png" alt="" width="159" height="152"></span>
+          <span class="bean" style="--cx:14.61;--cy:15.65;--w:7.03;--z:.5;--d:240ms;--fd:8.1s"><img src="asset/frame1/variant2/coffee%20ro-07%201.png" alt="" width="135" height="154"></span>
+          <span class="bean" style="--cx:83.31;--cy:35.42;--w:13.91;--z:.9;--d:100ms;--fd:7.1s"><img src="asset/frame1/variant2/coffee%20ro-07%202.png" alt="" width="267" height="229"></span>
+          <span class="bean" style="--cx:79.11;--cy:15;--w:6.25;--z:.5;--d:220ms;--fd:6.6s"><img src="asset/frame1/variant2/coffee%20ro-08%201.png" alt="" width="120" height="140"></span>
         </div>
-      </figure>
-      <figure class="slide slide-robusta" data-title="USAGI Robusta" data-product="robusta">
-        <div class="product-scene">
-          <div class="product-wordmark" aria-hidden="true">
-            <img class="wordmark-rob" src="asset/frame1/variant1/ROB.png" alt="" width="217" height="82">
-            <img class="wordmark-usta" src="asset/frame1/variant1/USTA.png" alt="" width="267" height="82">
-          </div>
-          <img class="product-bag" src="asset/frame1/variant1/MOCKUP%20BAG%20NEW%20copy%201.png" alt="Túi cà phê Robusta USAGI 500 g." width="465" height="721">
+      </div>
+
+      <div class="slide" data-title="USAGI Robusta" data-product="robusta" role="group" aria-roledescription="slide" aria-label="2 / 3: Robusta" aria-hidden="true">
+        <img class="product" src="asset/frame1/variant1/MOCKUP%20BAG%20NEW%20copy%201.png" alt="Túi cà phê Robusta USAGI 500 g." width="465" height="721" style="--x:39.583%;--y:16.667%;--w:24.219%">
+        <img class="word word-left" src="asset/frame1/variant1/ROB.png" alt="" width="217" height="82" style="--x:29.74%;--y:48.704%;--w:11.302%">
+        <img class="word word-right" src="asset/frame1/variant1/USTA.png" alt="" width="267" height="82" style="--x:60.938%;--y:48.704%;--w:13.906%">
+        <div class="beans" aria-hidden="true">
+          <span class="bean fore" style="--cx:90.63;--cy:83.38;--w:16.15;--z:1.6;--d:0ms;--fd:7.4s"><img src="asset/frame1/variant1/coffee%20ro-02%201.png" alt="" width="310" height="287"></span>
+          <span class="bean fore" style="--cx:15.6;--cy:74.54;--w:20.89;--z:1.8;--d:60ms;--fd:8.6s"><img src="asset/frame1/variant1/coffee%20ro-03%201.png" alt="" width="401" height="424"></span>
+          <span class="bean" style="--cx:25.81;--cy:30.74;--w:12.03;--z:1;--d:120ms;--fd:6.8s"><img src="asset/frame1/variant1/coffee%20ro-04%201.png" alt="" width="231" height="210"></span>
+          <span class="bean" style="--cx:26.54;--cy:15.56;--w:8.28;--z:.6;--d:200ms;--fd:7.9s"><img src="asset/frame1/variant1/coffee%20ro-06%201.png" alt="" width="159" height="152"></span>
+          <span class="bean" style="--cx:33.15;--cy:70.09;--w:8.28;--z:.6;--d:160ms;--fd:6.4s"><img src="asset/frame1/variant1/coffee%20ro-06%202.png" alt="" width="159" height="152"></span>
+          <span class="bean" style="--cx:17.76;--cy:19.31;--w:9.27;--z:.7;--d:240ms;--fd:8.1s"><img src="asset/frame1/variant1/coffee%20ro-07%201.png" alt="" width="178" height="151"></span>
+          <span class="bean" style="--cx:75.68;--cy:27.22;--w:12.08;--z:.9;--d:100ms;--fd:7.1s"><img src="asset/frame1/variant1/coffee%20ro-07%202.png" alt="" width="232" height="216"></span>
+          <span class="bean" style="--cx:78.59;--cy:10.19;--w:6.25;--z:.5;--d:220ms;--fd:6.6s"><img src="asset/frame1/variant1/coffee%20ro-08%201.png" alt="" width="120" height="140"></span>
         </div>
-      </figure>
-      <figure class="slide slide-filter" data-title="USAGI Coffee Filter" data-product="filter">
-        <div class="product-scene">
-          <div class="product-wordmark filter-wordmark" aria-hidden="true">
-            <img class="wordmark-coffee" src="asset/frame1/variant3/COFFEEE.png" alt="" width="466" height="82">
-            <img class="wordmark-filter" src="asset/frame1/variant3/FILTER.png" alt="" width="330" height="79">
-          </div>
-          <img class="filter-assembly" src="asset/frame1/variant3/B%E1%BB%99%20l%E1%BB%8Dc%20c%C3%A0%20ph%C3%AA%20kim%20lo%E1%BA%A1i%20t%C3%A1ch%20l%E1%BB%9Bp%20copy%201.png" alt="Bộ lọc cà phê kim loại USAGI gồm nắp, phễu lọc và các chi tiết tách lớp." width="697" height="762">
+      </div>
+
+      <div class="slide" data-title="USAGI Coffee Filter" data-product="filter" role="group" aria-roledescription="slide" aria-label="3 / 3: Phin cà phê" aria-hidden="true">
+        <img class="product" src="asset/frame1/variant3/B%E1%BB%99%20l%E1%BB%8Dc%20c%C3%A0%20ph%C3%AA%20kim%20lo%E1%BA%A1i%20t%C3%A1ch%20l%E1%BB%9Bp%20copy%201.png" alt="Bộ lọc cà phê kim loại USAGI gồm nắp, phễu lọc và các chi tiết tách lớp." width="697" height="762" style="--x:26.042%;--y:13.519%;--w:36.302%">
+        <img class="word word-left" src="asset/frame1/variant3/COFFEEE.png" alt="" width="466" height="82" style="--x:20.625%;--y:48.704%;--w:24.271%">
+        <img class="word word-right" src="asset/frame1/variant3/FILTER.png" alt="" width="330" height="79" style="--x:60.99%;--y:48.796%;--w:17.188%">
+        <div class="beans" aria-hidden="true">
+          <span class="bean fore" style="--cx:16.93;--cy:73.98;--w:29.79;--z:1.9;--d:0ms;--fd:8.8s"><img src="asset/frame1/variant3/Hat%20ara-02%201.png" alt="" width="572" height="550"></span>
+          <span class="bean" style="--cx:84.19;--cy:70.88;--w:18.28;--z:1.3;--d:70ms;--fd:7.3s"><img src="asset/frame1/variant3/coffee%20ro-04%202.png" alt="" width="351" height="319"></span>
+          <span class="bean" style="--cx:15.26;--cy:16.67;--w:10.42;--z:.7;--d:150ms;--fd:6.9s"><img src="asset/frame1/variant3/Hat%20ara-06%201.png" alt="" width="200" height="200"></span>
+          <span class="bean" style="--cx:84.24;--cy:15.65;--w:9.74;--z:.7;--d:200ms;--fd:7.7s"><img src="asset/frame1/variant3/Hat%20ara-07%201.png" alt="" width="187" height="178"></span>
+          <span class="bean" style="--cx:73.28;--cy:29.49;--w:6.77;--z:.5;--d:250ms;--fd:6.5s"><img src="asset/frame1/variant3/coffee%20ro-05%201.png" alt="" width="130" height="121"></span>
         </div>
-      </figure>
-    </div>
-    <div class="bean-orbit bean-orbit-arabica" aria-hidden="true">
-      <img src="asset/frame1/variant2/coffee%20ro-02%201.png" alt="" width="310" height="287">
-      <img src="asset/frame1/variant2/coffee%20ro-03%201.png" alt="" width="401" height="424">
-      <img src="asset/frame1/variant2/coffee%20ro-04%201.png" alt="" width="365" height="273">
-      <img src="asset/frame1/variant2/coffee%20ro-06%201.png" alt="" width="159" height="152">
-      <img src="asset/frame1/variant2/coffee%20ro-06%202.png" alt="" width="159" height="152">
-      <img src="asset/frame1/variant2/coffee%20ro-07%201.png" alt="" width="135" height="154">
-      <img src="asset/frame1/variant2/coffee%20ro-07%202.png" alt="" width="267" height="229">
-      <img src="asset/frame1/variant2/coffee%20ro-08%201.png" alt="" width="120" height="140">
-    </div>
-    <div class="bean-orbit bean-orbit-robusta" aria-hidden="true">
-      <img src="asset/frame1/variant1/coffee%20ro-02%201.png" alt="" width="310" height="287">
-      <img src="asset/frame1/variant1/coffee%20ro-03%201.png" alt="" width="401" height="424">
-      <img src="asset/frame1/variant1/coffee%20ro-04%201.png" alt="" width="231" height="210">
-      <img src="asset/frame1/variant1/coffee%20ro-06%201.png" alt="" width="159" height="152">
-      <img src="asset/frame1/variant1/coffee%20ro-06%202.png" alt="" width="159" height="152">
-      <img src="asset/frame1/variant1/coffee%20ro-07%201.png" alt="" width="178" height="151">
-      <img src="asset/frame1/variant1/coffee%20ro-07%202.png" alt="" width="232" height="216">
-      <img src="asset/frame1/variant1/coffee%20ro-08%201.png" alt="" width="120" height="140">
-    </div>
-    <div class="bean-orbit bean-orbit-filter" aria-hidden="true">
-      <img src="asset/frame1/variant3/Hat%20ara-06%201.png" alt="" width="200" height="200">
-      <img src="asset/frame1/variant3/Hat%20ara-07%201.png" alt="" width="187" height="178">
-      <img src="asset/frame1/variant3/coffee%20ro-05%201.png" alt="" width="130" height="121">
-      <img src="asset/frame1/variant3/Hat%20ara-02%201.png" alt="" width="572" height="550">
-      <img src="asset/frame1/variant3/coffee%20ro-04%202.png" alt="" width="351" height="319">
+      </div>
     </div>
     <button class="arrow prev" type="button" aria-label="Xem sản phẩm trước">
       <img src="asset/frame2/L%20button.png" alt="" width="60" height="60">
@@ -87,25 +81,137 @@
     <button class="arrow next" type="button" aria-label="Xem sản phẩm tiếp theo">
       <img src="asset/frame2/R%20button.png" alt="" width="60" height="60">
     </button>
-    <h1 class="sr-only" id="heroTitle">USAGI Arabica</h1>
   </section>
 
   <section class="art-section story" id="about" tabindex="-1" aria-labelledby="about-title">
-    <h2 class="sr-only" id="about-title">Câu chuyện USAGI</h2>
-    <img src="asset/frame2/Story.png" alt="Câu chuyện USAGI: cà phê từ Lâm Đồng, rang từng mẻ nhỏ, không thêm gì vào; một tách cà phê dành cho những phút giây chậm lại." width="1920" height="1006" loading="lazy">
+    <div class="sr-only">
+      <h2 id="about-title">Câu chuyện USAGI</h2>
+      <p>We believe in simple things. Chúng tôi không nghĩ ai cũng cần USAGI.</p>
+      <p>Nhưng nếu bạn từng uống vội ly cà phê, vừa uống vừa trả lời tin nhắn, rồi quên mất ly vừa rồi có vị gì, có lẽ bạn hiểu vì sao USAGI có mặt ở đây. Usagi là con thỏ trong tiếng Nhật. Nhỏ, lặng, và nghe thấy mọi thứ trước khi ai khác kịp nhận ra.</p>
+      <p>Chúng tôi làm hai loại cà phê và một ít trà. Hạt từ Lâm Đồng. Rang từng mẻ nhỏ. Không thêm gì vào.</p>
+      <p>Tôi nhận ra mình không thiếu một ly cà phê. Tôi thiếu một khoảng thời gian để thật sự ngồi xuống và uống nó. Nếu điều này nghe quen, ly cà phê của bạn đang ở đây.</p>
+    </div>
+    <div class="canvas" aria-hidden="true">
+      <div class="canvas-bg">
+        <img src="asset/web/story/bg.jpg" alt="" width="1920" height="1006" loading="lazy" decoding="async">
+      </div>
+      <div class="canvas-text">
+        <img class="tl tl-display" data-reveal src="asset/web/story/text-00.png" alt="" width="614" height="80" loading="lazy" decoding="async" style="--x:5.469%;--y:7.256%;--w:31.979%">
+        <img class="tl" data-reveal src="asset/web/story/text-01.png" alt="" width="319" height="30" loading="lazy" decoding="async" style="--x:5.365%;--y:15.109%;--w:16.615%">
+        <img class="tl" data-reveal src="asset/web/story/text-02.png" alt="" width="466" height="33" loading="lazy" decoding="async" style="--x:5.417%;--y:17.793%;--w:24.271%">
+        <img class="tl" data-reveal src="asset/web/story/text-03.png" alt="" width="662" height="40" loading="lazy" decoding="async" style="--x:5.417%;--y:23.757%;--w:34.479%">
+        <img class="tl" data-reveal src="asset/web/story/text-04.png" alt="" width="671" height="34" loading="lazy" decoding="async" style="--x:5.417%;--y:26.64%;--w:34.948%">
+        <img class="tl" data-reveal src="asset/web/story/text-05.png" alt="" width="278" height="31" loading="lazy" decoding="async" style="--x:5.365%;--y:29.92%;--w:14.479%">
+        <img class="tl" data-reveal src="asset/web/story/text-06.png" alt="" width="654" height="33" loading="lazy" decoding="async" style="--x:5.417%;--y:32.704%;--w:34.063%">
+        <img class="tl" data-reveal src="asset/web/story/text-07.png" alt="" width="423" height="30" loading="lazy" decoding="async" style="--x:5.417%;--y:35.984%;--w:22.031%">
+        <img class="tl" data-reveal src="asset/web/story/text-08.png" alt="" width="609" height="30" loading="lazy" decoding="async" style="--x:5.417%;--y:41.948%;--w:31.719%">
+        <img class="tl" data-reveal src="asset/web/story/text-09.png" alt="" width="517" height="33" loading="lazy" decoding="async" style="--x:5.365%;--y:44.632%;--w:26.927%">
+        <img class="tl" data-reveal src="asset/web/story/text-10.png" alt="" width="650" height="33" loading="lazy" decoding="async" style="--x:5.365%;--y:50.596%;--w:33.854%">
+        <img class="tl" data-reveal src="asset/web/story/text-11.png" alt="" width="583" height="34" loading="lazy" decoding="async" style="--x:5.417%;--y:53.479%;--w:30.365%">
+        <img class="tl" data-reveal src="asset/web/story/text-12.png" alt="" width="621" height="33" loading="lazy" decoding="async" style="--x:5.417%;--y:56.561%;--w:32.344%">
+      </div>
+    </div>
   </section>
 
   <section class="art-section journal" id="journal" tabindex="-1" aria-labelledby="journal-title">
-    <h2 class="sr-only" id="journal-title">Small details make a better cup</h2>
-    <img src="asset/frame2/journal.png" alt="Năm bước pha cà phê đá USAGI: cho đá, rót cà phê, thêm sữa đặc, thêm nước hoặc sữa và tìm tỉ lệ phù hợp." width="1920" height="4583" loading="lazy">
+    <div class="sr-only">
+      <h2 id="journal-title">Small details make a better cup.</h2>
+      <p>Một vài gợi ý nhỏ để bạn thưởng thức cà phê ngon hơn, ở bất cứ đâu.</p>
+      <ol>
+        <li>Ice first — Start with ice. Cho đá vào ly trước để giữ cà phê luôn mát lạnh và cân bằng vị.</li>
+        <li>Pour slowly — Let the flavor unfold. Rót cà phê cốt từ từ để hương vị lan tỏa đều, giữ được độ thơm và hậu vị.</li>
+        <li>Add condensed milk — Make it your way. Thêm sữa đặc theo khẩu vị để tạo nên ly cà phê sữa Sài Gòn đậm đà, hài hòa. Sữa đặc 20–40 ml (tùy khẩu vị).</li>
+        <li>Add water or milk — Make it your way. Thêm nước lạnh hoặc sữa theo khẩu vị để tạo nên ly cà phê đúng gu của bạn. Nước lạnh 90–100 ml; sữa 90–100 ml.</li>
+        <li>Find your balance — Same coffee, different moods.
+          <ul>
+            <li>Đậm nguyên bản: trọn vị cà phê. Cà phê đen nguyên bản, đậm đà và mạnh mẽ.</li>
+            <li>Sài Gòn đậm đà: ngọt béo, đậm vị. Cà phê hòa cùng sữa đặc, đúng chất cà phê sữa Sài Gòn.</li>
+            <li>Êm mượt: béo nhẹ, hài hòa. Thêm sữa tươi cho vị cà phê dịu hơn, mềm và dễ uống.</li>
+            <li>Thanh nhẹ: nhẹ vị, dễ uống. Thêm nước để mở vị cà phê, thanh hơn theo phong cách Americano.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+    <div class="canvas" aria-hidden="true">
+      <img class="journal-bg" src="asset/web/journal/bg.jpg" alt="" width="1920" height="1595" loading="lazy" decoding="async" style="--y:65.197%">
+      <span class="ph from-right" data-reveal style="--x:40.156%;--y:0%;--w:59.844%;--h:15.71%"><img src="asset/web/journal/photo-0.jpg" alt="" width="1149" height="720" loading="lazy" decoding="async"></span>
+      <span class="ph from-right" data-reveal style="--x:50.052%;--y:17.238%;--w:46.875%;--h:13.485%"><img src="asset/web/journal/photo-1.jpg" alt="" width="900" height="618" loading="lazy" decoding="async"></span>
+      <span class="ph from-left" data-reveal style="--x:3.073%;--y:32.228%;--w:46.875%;--h:13.485%"><img src="asset/web/journal/photo-2.jpg" alt="" width="900" height="618" loading="lazy" decoding="async"></span>
+      <span class="ph from-right" data-reveal style="--x:50.052%;--y:47.218%;--w:46.875%;--h:13.485%"><img src="asset/web/journal/photo-3.jpg" alt="" width="900" height="618" loading="lazy" decoding="async"></span>
+      <span class="ph from-left" data-reveal style="--x:3.073%;--y:62.208%;--w:46.875%;--h:13.485%"><img src="asset/web/journal/photo-4.jpg" alt="" width="900" height="618" loading="lazy" decoding="async"></span>
+      <span class="cup cup-0" data-reveal style="--x:6.51%;--y:87.388%;--w:15%;--h:7.528%;--i:0"><img src="asset/web/journal/cup-0.jpg" alt="" width="288" height="345" loading="lazy" decoding="async"></span>
+      <span class="cup cup-1" data-reveal style="--x:29.635%;--y:87.454%;--w:15%;--h:7.462%;--i:1"><img src="asset/web/journal/cup-1.jpg" alt="" width="288" height="342" loading="lazy" decoding="async"></span>
+      <span class="cup cup-2" data-reveal style="--x:53.594%;--y:87.388%;--w:15.365%;--h:7.528%;--i:2"><img src="asset/web/journal/cup-2.jpg" alt="" width="295" height="345" loading="lazy" decoding="async"></span>
+      <span class="cup cup-3" data-reveal style="--x:77.24%;--y:87.388%;--w:15.521%;--h:7.528%;--i:3"><img src="asset/web/journal/cup-3.jpg" alt="" width="298" height="345" loading="lazy" decoding="async"></span>
+      <img class="tl tl-display" data-reveal src="asset/web/journal/text-00.png" alt="" width="477" height="54" loading="lazy" decoding="async" style="--x:8.542%;--y:5.499%;--w:24.844%">
+      <img class="tl tl-display" data-reveal src="asset/web/journal/text-01.png" alt="" width="640" height="54" loading="lazy" decoding="async" style="--x:4.74%;--y:7.244%;--w:33.333%">
+      <img class="tl" data-reveal src="asset/web/journal/text-02.png" alt="" width="460" height="35" loading="lazy" decoding="async" style="--x:9.375%;--y:9.513%;--w:23.958%">
+      <img class="tl" data-reveal src="asset/web/journal/text-03.png" alt="" width="320" height="33" loading="lazy" decoding="async" style="--x:13.021%;--y:10.212%;--w:16.667%">
+      <img class="tl tl-num" data-reveal src="asset/web/journal/text-04.png" alt="" width="118" height="101" loading="lazy" decoding="async" style="--x:35.833%;--y:20.467%;--w:6.146%">
+      <img class="tl" data-reveal src="asset/web/journal/text-05.png" alt="" width="162" height="34" loading="lazy" decoding="async" style="--x:33.802%;--y:23.456%;--w:8.438%">
+      <img class="tl" data-reveal src="asset/web/journal/text-06.png" alt="" width="220" height="34" loading="lazy" decoding="async" style="--x:31.094%;--y:24.438%;--w:11.458%">
+      <img class="tl" data-reveal src="asset/web/journal/text-07.png" alt="" width="362" height="34" loading="lazy" decoding="async" style="--x:23.75%;--y:26.642%;--w:18.854%">
+      <img class="tl" data-reveal src="asset/web/journal/text-08.png" alt="" width="308" height="33" loading="lazy" decoding="async" style="--x:26.563%;--y:27.318%;--w:16.042%">
+      <img class="tl tl-num" data-reveal src="asset/web/journal/text-09.png" alt="" width="144" height="101" loading="lazy" decoding="async" style="--x:56.042%;--y:35.828%;--w:7.5%">
+      <img class="tl" data-reveal src="asset/web/journal/text-10.png" alt="" width="253" height="34" loading="lazy" decoding="async" style="--x:56.875%;--y:38.817%;--w:13.177%">
+      <img class="tl" data-reveal src="asset/web/journal/text-11.png" alt="" width="328" height="34" loading="lazy" decoding="async" style="--x:56.875%;--y:39.799%;--w:17.083%">
+      <img class="tl" data-reveal src="asset/web/journal/text-12.png" alt="" width="381" height="34" loading="lazy" decoding="async" style="--x:56.875%;--y:42.003%;--w:19.844%">
+      <img class="tl" data-reveal src="asset/web/journal/text-13.png" alt="" width="392" height="33" loading="lazy" decoding="async" style="--x:56.771%;--y:42.679%;--w:20.417%">
+      <img class="tl tl-num" data-reveal src="asset/web/journal/text-14.png" alt="" width="143" height="101" loading="lazy" decoding="async" style="--x:34.844%;--y:50.447%;--w:7.448%">
+      <img class="tl" data-reveal src="asset/web/journal/text-15.png" alt="" width="407" height="34" loading="lazy" decoding="async" style="--x:21.042%;--y:53.437%;--w:21.198%">
+      <img class="tl" data-reveal src="asset/web/journal/text-16.png" alt="" width="273" height="40" loading="lazy" decoding="async" style="--x:28.333%;--y:54.44%;--w:14.219%">
+      <img class="tl" data-reveal src="asset/web/journal/text-17.png" alt="" width="431" height="34" loading="lazy" decoding="async" style="--x:20.208%;--y:55.88%;--w:22.448%">
+      <img class="tl" data-reveal src="asset/web/journal/text-18.png" alt="" width="387" height="30" loading="lazy" decoding="async" style="--x:22.448%;--y:56.622%;--w:20.156%">
+      <img class="tl" data-reveal src="asset/web/journal/text-19.png" alt="" width="103" height="34" loading="lazy" decoding="async" style="--x:37.24%;--y:57.866%;--w:5.365%">
+      <img class="tl" data-reveal src="asset/web/journal/text-20.png" alt="" width="107" height="25" loading="lazy" decoding="async" style="--x:37.031%;--y:58.63%;--w:5.573%">
+      <img class="tl" data-reveal src="asset/web/journal/text-21.png" alt="" width="135" height="34" loading="lazy" decoding="async" style="--x:35.573%;--y:59.197%;--w:7.031%">
+      <img class="tl tl-num" data-reveal src="asset/web/journal/text-22.png" alt="" width="151" height="101" loading="lazy" decoding="async" style="--x:55.938%;--y:65.808%;--w:7.865%">
+      <img class="tl" data-reveal src="asset/web/journal/text-23.png" alt="" width="365" height="34" loading="lazy" decoding="async" style="--x:56.771%;--y:68.798%;--w:19.01%">
+      <img class="tl" data-reveal src="asset/web/journal/text-24.png" alt="" width="273" height="40" loading="lazy" decoding="async" style="--x:56.927%;--y:69.801%;--w:14.219%">
+      <img class="tl" data-reveal src="asset/web/journal/text-25.png" alt="" width="486" height="33" loading="lazy" decoding="async" style="--x:56.771%;--y:71.482%;--w:25.313%">
+      <img class="tl" data-reveal src="asset/web/journal/text-26.png" alt="" width="333" height="31" loading="lazy" decoding="async" style="--x:56.823%;--y:72.202%;--w:17.344%">
+      <img class="tl" data-reveal src="asset/web/journal/text-27.png" alt="" width="362" height="33" loading="lazy" decoding="async" style="--x:57.24%;--y:73.489%;--w:18.854%">
+      <img class="tl" data-reveal src="asset/web/journal/text-28.png" alt="" width="385" height="25" loading="lazy" decoding="async" style="--x:57.917%;--y:74.253%;--w:20.052%">
+      <img class="tl tl-num" data-reveal src="asset/web/journal/text-29.png" alt="" width="149" height="101" loading="lazy" decoding="async" style="--x:83.594%;--y:78.9%;--w:7.76%">
+      <img class="tl tl-display" data-reveal src="asset/web/journal/text-30.png" alt="" width="628" height="54" loading="lazy" decoding="async" style="--x:58.021%;--y:82.042%;--w:32.708%">
+      <img class="tl" data-reveal src="asset/web/journal/text-31.png" alt="" width="538" height="40" loading="lazy" decoding="async" style="--x:63.49%;--y:83.504%;--w:28.021%">
+      <img class="tl" data-reveal src="asset/web/journal/text-32.png" alt="" width="154" height="25" loading="lazy" decoding="async" style="--x:10.104%;--y:95.745%;--w:8.021%">
+      <img class="tl" data-reveal src="asset/web/journal/text-33.png" alt="" width="118" height="23" loading="lazy" decoding="async" style="--x:10.99%;--y:96.291%;--w:6.146%">
+      <img class="tl" data-reveal src="asset/web/journal/text-34.png" alt="" width="188" height="23" loading="lazy" decoding="async" style="--x:9.271%;--y:96.771%;--w:9.792%">
+      <img class="tl" data-reveal src="asset/web/journal/text-35.png" alt="" width="161" height="22" loading="lazy" decoding="async" style="--x:9.948%;--y:97.251%;--w:8.385%">
+      <img class="tl" data-reveal src="asset/web/journal/text-36.png" alt="" width="140" height="25" loading="lazy" decoding="async" style="--x:33.958%;--y:95.745%;--w:7.292%">
+      <img class="tl" data-reveal src="asset/web/journal/text-37.png" alt="" width="140" height="23" loading="lazy" decoding="async" style="--x:33.958%;--y:96.291%;--w:7.292%">
+      <img class="tl" data-reveal src="asset/web/journal/text-38.png" alt="" width="244" height="23" loading="lazy" decoding="async" style="--x:31.25%;--y:96.771%;--w:12.708%">
+      <img class="tl" data-reveal src="asset/web/journal/text-39.png" alt="" width="192" height="23" loading="lazy" decoding="async" style="--x:32.604%;--y:97.229%;--w:10%">
+      <img class="tl" data-reveal src="asset/web/journal/text-40.png" alt="" width="84" height="25" loading="lazy" decoding="async" style="--x:59.583%;--y:95.745%;--w:4.375%">
+      <img class="tl" data-reveal src="asset/web/journal/text-41.png" alt="" width="136" height="22" loading="lazy" decoding="async" style="--x:58.229%;--y:96.291%;--w:7.083%">
+      <img class="tl" data-reveal src="asset/web/journal/text-42.png" alt="" width="246" height="23" loading="lazy" decoding="async" style="--x:55.365%;--y:96.771%;--w:12.813%">
+      <img class="tl" data-reveal src="asset/web/journal/text-43.png" alt="" width="172" height="24" loading="lazy" decoding="async" style="--x:57.292%;--y:97.229%;--w:8.958%">
+      <img class="tl" data-reveal src="asset/web/journal/text-44.png" alt="" width="223" height="32" loading="lazy" decoding="async" style="--x:83.333%;--y:95.592%;--w:11.615%">
+      <img class="tl" data-reveal src="asset/web/journal/text-45.png" alt="" width="128" height="23" loading="lazy" decoding="async" style="--x:82.604%;--y:96.291%;--w:6.667%">
+      <img class="tl" data-reveal src="asset/web/journal/text-46.png" alt="" width="299" height="24" loading="lazy" decoding="async" style="--x:78.125%;--y:96.749%;--w:15.573%">
+      <img class="tl" data-reveal src="asset/web/journal/text-47.png" alt="" width="221" height="23" loading="lazy" decoding="async" style="--x:80.156%;--y:97.251%;--w:11.51%">
+    </div>
   </section>
 
   <section class="art-section contact" id="contact" tabindex="-1" aria-labelledby="contact-title">
-    <h2 class="sr-only" id="contact-title">Good coffee fits into your day</h2>
+    <h2 class="sr-only" id="contact-title">Good coffee fits into your day.</h2>
     <div class="contact-stage">
-      <img src="asset/frame2/contact.png" alt="Liên hệ USAGI Coffee: 0938.512.599 hoặc facebook.com/Usagicoffeetea." width="1912" height="639" loading="lazy">
-      <a class="contact-link phone" href="tel:+84938512599" aria-label="Gọi USAGI Coffee qua số 0938 512 599"></a>
-      <a class="contact-link facebook" href="https://www.facebook.com/Usagicoffeetea" aria-label="USAGI Coffee trên Facebook"></a>
+      <div class="canvas-bg" aria-hidden="true">
+        <img src="asset/web/contact/bg.jpg" alt="" width="1912" height="639" loading="lazy" decoding="async">
+      </div>
+      <div class="canvas-text" aria-hidden="true">
+      <img class="tl tl-display" data-reveal src="asset/web/contact/text-00.png" alt="" width="371" height="54" loading="lazy" decoding="async" style="--x:40.324%;--y:10.798%;--w:19.404%">
+      <img class="tl tl-display" data-reveal src="asset/web/contact/text-01.png" alt="" width="508" height="67" loading="lazy" decoding="async" style="--x:36.768%;--y:23.318%;--w:26.569%">
+      <img class="tl" data-reveal src="asset/web/contact/text-02.png" alt="" width="198" height="31" loading="lazy" decoding="async" style="--x:44.874%;--y:36.62%;--w:10.356%">
+      <img class="tl" data-reveal src="asset/web/contact/text-03.png" alt="" width="461" height="43" loading="lazy" decoding="async" style="--x:38.18%;--y:43.662%;--w:24.111%">
+      </div>
+      <a class="contact-link" href="tel:+84938512599" style="--x:44.456%;--y:35.368%;--w:11.192%;--h:7.199%">
+        <span class="sr-only">Gọi USAGI Coffee: 0938 512 599</span>
+      </a>
+      <a class="contact-link" href="https://www.facebook.com/Usagicoffeetea" style="--x:37.762%;--y:42.879%;--w:27.667%;--h:8.764%">
+        <span class="sr-only">USAGI Coffee trên Facebook: facebook.com/Usagicoffeetea</span>
+      </a>
     </div>
   </section>
 </main>
