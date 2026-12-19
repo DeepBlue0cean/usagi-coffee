@@ -1,0 +1,14 @@
+Nhạc nền ở phần "Câu chuyện USAGI"
+
+Tác giả:   HoliznaCC0
+Giấy phép: CC0 1.0 (phạm vi công cộng) - https://creativecommons.org/publicdomain/zero/1.0/
+Nguồn:     https://opengameart.org/node/161819
+           https://opengameart.org/content/chill-beats-collection
+
+morning-coffee.m4a            Morning Coffee
+a-little-shade.m4a            A Little Shade
+windows-down.m4a              Windows Down
+autumn.m4a                    Autumn
+glad-to-be-stuck-inside.m4a   Glad To Be Stuck Inside
+
+Đã nén lại sang AAC 96 kbps và cân âm lượng về cùng mức; bài "Autumn" cắt bớt khoảng lặng ở cuối.
